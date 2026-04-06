@@ -1,12 +1,71 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Estudiante\\source\\repos\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\Estudiante\\Desktop\\WEB3\\EXAMEN_WEB3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D24814CC-49C6-1026-ADDC-6CFA4CE795D8}|EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj|c:\\users\\estudiante\\desktop\\web3\\examen_web3\\examen_ovando_manuel_cox_dayana\\models\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24814CC-49C6-1026-ADDC-6CFA4CE795D8}|EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj|solutionrelative:examen_ovando_manuel_cox_dayana\\models\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24814CC-49C6-1026-ADDC-6CFA4CE795D8}|EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj|c:\\users\\estudiante\\desktop\\web3\\examen_web3\\examen_ovando_manuel_cox_dayana\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24814CC-49C6-1026-ADDC-6CFA4CE795D8}|EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj|solutionrelative:examen_ovando_manuel_cox_dayana\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D24814CC-49C6-1026-ADDC-6CFA4CE795D8}|EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj|c:\\users\\estudiante\\desktop\\web3\\examen_web3\\examen_ovando_manuel_cox_dayana\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D24814CC-49C6-1026-ADDC-6CFA4CE795D8}|EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj|solutionrelative:examen_ovando_manuel_cox_dayana\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\WEB3\\EXAMEN_WEB3\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\Models\\Reserva.cs",
+              "RelativeDocumentMoniker": "EXAMEN_OVANDO_MANUEL_COX_DAYANA\\Models\\Reserva.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\WEB3\\EXAMEN_WEB3\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\Models\\Reserva.cs",
+              "RelativeToolTip": "EXAMEN_OVANDO_MANUEL_COX_DAYANA\\Models\\Reserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T21:15:21.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\WEB3\\EXAMEN_WEB3\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\Models\\Hotel.cs",
+              "RelativeDocumentMoniker": "EXAMEN_OVANDO_MANUEL_COX_DAYANA\\Models\\Hotel.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\WEB3\\EXAMEN_WEB3\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\Models\\Hotel.cs",
+              "RelativeToolTip": "EXAMEN_OVANDO_MANUEL_COX_DAYANA\\Models\\Hotel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T21:14:27.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\WEB3\\EXAMEN_WEB3\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "EXAMEN_OVANDO_MANUEL_COX_DAYANA\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\WEB3\\EXAMEN_WEB3\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "EXAMEN_OVANDO_MANUEL_COX_DAYANA\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T21:09:33.572Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

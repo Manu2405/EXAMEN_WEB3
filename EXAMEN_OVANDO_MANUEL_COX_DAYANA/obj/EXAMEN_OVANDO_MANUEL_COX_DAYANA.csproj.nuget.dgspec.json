@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Estudiante\\source\\repos\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj": {}
+    "C:\\Users\\Estudiante\\Desktop\\WEB3\\EXAMEN_WEB3\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Estudiante\\source\\repos\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj": {
+    "C:\\Users\\Estudiante\\Desktop\\WEB3\\EXAMEN_WEB3\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Estudiante\\source\\repos\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj",
+        "projectUniqueName": "C:\\Users\\Estudiante\\Desktop\\WEB3\\EXAMEN_WEB3\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj",
         "projectName": "EXAMEN_OVANDO_MANUEL_COX_DAYANA",
-        "projectPath": "C:\\Users\\Estudiante\\source\\repos\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj",
+        "projectPath": "C:\\Users\\Estudiante\\Desktop\\WEB3\\EXAMEN_WEB3\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA.csproj",
         "packagesPath": "C:\\Users\\Estudiante\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Estudiante\\source\\repos\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\obj\\",
+        "outputPath": "C:\\Users\\Estudiante\\Desktop\\WEB3\\EXAMEN_WEB3\\EXAMEN_OVANDO_MANUEL_COX_DAYANA\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
